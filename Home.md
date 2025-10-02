@@ -1,4 +1,4 @@
-`#!/usr/bin/env python3
+```#!/usr/bin/env python3
 """
 学習済みPyTorchモデルをONNX形式に変換するスクリプト
 """
@@ -191,4 +191,4 @@ def main():
     print(f"Converted ONNX model: {args.output}")
 
 if __name__ == '__main__':
-    main()`
+    main()```
